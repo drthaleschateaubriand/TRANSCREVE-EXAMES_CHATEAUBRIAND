@@ -1,0 +1,5 @@
+{
+  "name": "Medical Exam Comparator",
+  "description": "Upload medical exam PDFs or images to generate consolidated comparative tables of results, organized by patient and date.",
+  "requestFramePermissions": []
+}
